@@ -1,4 +1,4 @@
 # apnacollege-demo
 This is my first Git Repository.
 <br>
-Author-Aryan Bhargav
+Author-Aryan Bhargav (CSE(AI&ML))
